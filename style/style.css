@@ -81,8 +81,9 @@ nav a:hover{
 
 nav {
     background-image: linear-gradient(to bottom, #002e2a, var(--verde_escuro));
-    padding: 10px;
-    text-align: center;
+    gap: 10px;
+    justify-content: center;
+    display: flex;
 }
 
 body{
